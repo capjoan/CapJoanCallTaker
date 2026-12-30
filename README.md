@@ -1,6 +1,6 @@
 # 📞 CapJoan 911 CallTaker
 
-### A guided call-taking companion for DOJRP
+### A guided call-taking companion for GTA 5 RP
 
 ![Version](https://img.shields.io/badge/version-0.0.24_Alpha-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
